@@ -3,8 +3,8 @@ updates:
   - package-ecosystem: bun
     directory: /
     schedule:
-      interval: weekly
-    # one PR per week instead of one per package
+      interval: monthly
+    # one PR per month instead of one per package
     groups:
       deps:
         patterns: ["*"]
@@ -15,7 +15,9 @@ updates:
   - package-ecosystem: github-actions
     directory: /
     schedule:
-      interval: weekly
+      interval: monthly
     groups:
       actions:
         patterns: ["*"]
+    commit-message:
+      prefix: ci
